@@ -18,7 +18,7 @@ RUN set -ex \
 	&& tar -xz --strip-components=1 -f /tmp/grafana.tgz
 
 # build image
-FROM docker.io/icinga/icingaweb2:latest@sha256:a3d068f0dc69cc0cc0702e340f13f4e203362efd4c53695f8036accab68088f0
+FROM docker.io/icinga/icingaweb2:latest@sha256:1e36f1605bceb557eaf970dacbfb1d304520d246c1b944a1bae704bc52d04f9b
 
 COPY --from=downloader /monitoring /usr/share/icingaweb2/modules/monitoring
 COPY --from=downloader /grafana /usr/share/icingaweb2/modules/grafana
